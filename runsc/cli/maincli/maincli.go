@@ -63,11 +63,13 @@ func commands() (map[util.SubCommand]string, []subcommands.Command) {
 
 		// Non-OCI user-facing runsc commands.
 		new(cmd.Do):           userGroup,
+		new(cmd.Fork):         userGroup,
 		new(cmd.FSCheckpoint): userGroup,
 		new(cmd.PortForward):  userGroup,
 		new(cmd.Read):         userGroup,
 		new(cmd.SandboxExec):  userGroup,
 		new(cmd.Tar):          userGroup,
+		new(cmd.Template):     userGroup,
 
 		// Helpers.
 		new(cmd.Install):     helperGroup,

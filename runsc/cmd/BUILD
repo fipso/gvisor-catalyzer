@@ -45,6 +45,7 @@ go_library(
         "start.go",
         "state.go",
         "tar.go",
+        "template.go",
         "update.go",
         "usage.go",
         "wait.go",
